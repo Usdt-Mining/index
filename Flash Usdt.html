@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 26.8.2.2 (Linux)"/>
+	<meta name="created" content="00:00:00"/>
+	<meta name="changed" content="00:00:00"/>
+	<style type="text/css">
+		@page { size: 8.27in 11.69in; margin: 0.79in }
+		p { margin-bottom: 0.1in; line-height: 115%; background: transparent }
+		pre { font-size: 10pt; font-family: "Liberation Mono", monospace; background: transparent }
+	</style>
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><pre>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;⚡ FLASH USDT – Professional Flash Service&lt;/title&gt;
+  &lt;script src=&quot;https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js&quot;&gt;&lt;/script&gt;
+  &lt;style&gt;
+    :root {
+      --bg: #05070f;
+      --bg-soft: #0c1120;
+      --card: #111827;
+      --card-hover: #16203a;
+      --line: #1e2a44;
+      --line-bright: #2c3d5e;
+      --text: #e6eefc;
+      --text-dim: #8a9bb8;
+      --usdt: #26a17b;
+      --usdt-bright: #50af95;
+      --usdt-glow: rgba(38, 161, 123, 0.35);
+      --cyan: #22d3ee;
+      --violet: #a855f7;
+      --gold: #fbbf24;
+      --gold-glow: rgba(251, 191, 36, 0.35);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      font-family: 'Courier New', monospace;
+      color: var(--text);
+      overflow-x: hidden;
+      line-height: 1.5;
+      position: relative;
+    }
+
+    /* ===== GALAXY BACKGROUND ===== */
+    .galaxy {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 60% 45% at 15% 10%, rgba(34, 211, 238, 0.10), transparent 60%),
+        radial-gradient(ellipse 55% 40% at 85% 20%, rgba(168, 85, 247, 0.12), transparent 60%),
+        radial-gradient(ellipse 70% 50% at 50% 100%, rgba(38, 161, 123, 0.10), transparent 65%),
+        #05070f;
+    }
+    .galaxy::before {
+      content: &quot;&quot;;
+      position: absolute;
+      inset: -20%;
+      background:
+        radial-gradient(circle at 30% 40%, rgba(34, 211, 238, 0.07), transparent 35%),
+        radial-gradient(circle at 70% 60%, rgba(168, 85, 247, 0.07), transparent 35%);
+      animation: nebulaDrift 24s ease-in-out infinite alternate;
+    }
+    @keyframes nebulaDrift {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(-4%, -3%) scale(1.08); }
+    }
+
+    /* Stars */
+    .stars, .stars2, .stars3 {
+      position: absolute;
+      inset: 0;
+      background-repeat: repeat;
+      border-radius: 50%;
+    }
+    .stars {
+      background-image:
+        radial-gradient(1px 1px at 20px 30px, #fff, transparent),
+        radial-gradient(1px 1px at 80px 120px, #cfe8ff, transparent),
+        radial-gradient(1.5px 1.5px at 150px 60px, #fff, transparent),
+        radial-gradient(1px 1px at 220px 180px, #a5d8ff, transparent),
+        radial-gradient(1px 1px at 300px 90px, #fff, transparent),
+        radial-gradient(1.5px 1.5px at 380px 200px, #fff, transparent);
+      background-size: 420px 240px;
+      animation: twinkle 4s ease-in-out infinite alternate;
+      opacity: 0.7;
+    }
+    .stars2 {
+      background-image:
+        radial-gradient(1px 1px at 50px 60px, #fff, transparent),
+        radial-gradient(1px 1px at 180px 40px, #b9e6ff, transparent),
+        radial-gradient(1px 1px at 260px 150px, #fff, transparent),
+        radial-gradient(1px 1px at 340px 100px, #e0c3ff, transparent);
+      background-size: 360px 220px;
+      animation: twinkle 6s ease-in-out infinite alternate-reverse;
+      opacity: 0.5;
+    }
+    .stars3 {
+      background-image:
+        radial-gradient(1.2px 1.2px at 100px 80px, #fff, transparent),
+        radial-gradient(1.2px 1.2px at 240px 200px, #fff, transparent),
+        radial-gradient(1.2px 1.2px at 320px 40px, #cfe8ff, transparent);
+      background-size: 300px 260px;
+      animation: twinkle 8s ease-in-out infinite alternate;
+      opacity: 0.4;
+    }
+    @keyframes twinkle {
+      0% { opacity: 0.25; }
+      100% { opacity: 0.8; }
+    }
+
+    /* Shooting star */
+    .shooting-star {
+      position: absolute;
+      top: 12%;
+      left: -10%;
+      width: 120px;
+      height: 2px;
+      background: linear-gradient(90deg, rgba(255,255,255,0), #fff, rgba(255,255,255,0));
+      transform: rotate(25deg);
+      animation: shoot 7s linear infinite;
+      opacity: 0;
+      filter: drop-shadow(0 0 6px #fff);
+    }
+    .shooting-star.delay { top: 40%; animation-delay: 3.5s; }
+    .shooting-star.delay2 { top: 65%; animation-delay: 5.5s; }
+    @keyframes shoot {
+      0% { transform: translateX(0) translateY(0) rotate(25deg); opacity: 0; }
+      8% { opacity: 1; }
+      30% { opacity: 1; }
+      100% { transform: translateX(120vw) translateY(40vh) rotate(25deg); opacity: 0; }
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* ===== TOP BAR ===== */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      margin-bottom: 30px;
+      border-bottom: 1px solid var(--line);
+      gap: 10px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 0; }
+    .brand svg { width: 40px; height: 40px; filter: drop-shadow(0 0 10px var(--usdt-glow)); flex-shrink: 0; }
+    .brand-text {
+      font-size: 1.35rem;
+      font-weight: 900;
+      letter-spacing: 3px;
+      color: #fff;
+      white-space: nowrap;
+    }
+    .brand-text span {
+      background: linear-gradient(135deg, var(--cyan), var(--violet));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .menu-btn {
+      width: 44px; height: 44px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: rgba(17, 24, 39, 0.7);
+      cursor: pointer;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 5px;
+      transition: 0.25s;
+      flex-shrink: 0;
+      backdrop-filter: blur(6px);
+    }
+    .menu-btn:hover { border-color: var(--cyan); box-shadow: 0 0 14px rgba(34,211,238,0.35); }
+    .menu-btn span { width: 20px; height: 2px; border-radius: 2px; background: #fff; display: block; transition: 0.25s; }
+    .menu-btn:hover span { background: var(--cyan); }
+
+    /* ===== DRAWER ===== */
+    .drawer-overlay {
+      position: fixed; inset: 0;
+      background: rgba(3, 6, 12, 0.6);
+      opacity: 0; pointer-events: none;
+      transition: 0.3s; z-index: 1100;
+      backdrop-filter: blur(3px);
+    }
+    .drawer-overlay.open { opacity: 1; pointer-events: auto; }
+
+    .drawer {
+      position: fixed;
+      top: 0; right: 0;
+      width: 280px; max-width: 82vw; height: 100vh;
+      background: linear-gradient(170deg, #0f1729, #070b15);
+      border-left: 1px solid var(--line);
+      box-shadow: -8px 0 40px rgba(0, 0, 0, 0.6);
+      transform: translateX(100%);
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: 1200;
+      display: flex; flex-direction: column;
+      padding: 20px 0;
+    }
+    .drawer.open { transform: translateX(0); }
+
+    .drawer-head {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 18px 14px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 10px;
+    }
+    .drawer-head .brand { flex: 1; }
+    .drawer-head .brand svg { width: 32px; height: 32px; }
+    .drawer-head .brand-text { font-size: 1.05rem; letter-spacing: 2px; }
+    .drawer-close {
+      font-size: 1.6rem; color: var(--text-dim);
+      cursor: pointer; line-height: 1;
+      padding: 4px 8px; border-radius: 6px; transition: 0.2s;
+    }
+    .drawer-close:hover { color: #fff; background: rgba(255,255,255,0.06); }
+
+    .drawer-nav { display: flex; flex-direction: column; padding: 0 10px; gap: 4px; }
+    .drawer-nav a {
+      display: flex; align-items: center; gap: 12px;
+      padding: 12px 14px; border-radius: 10px;
+      text-decoration: none; color: var(--text);
+      font-weight: bold; font-size: 0.88rem;
+      transition: 0.2s;
+    }
+    .drawer-nav a:hover {
+      background: rgba(34, 211, 238, 0.08);
+      color: var(--cyan);
+      transform: translateX(-4px);
+    }
+    .drawer-nav .nav-ico {
+      width: 30px; height: 30px; border-radius: 8px;
+      background: rgba(255,255,255,0.05);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.9rem; flex-shrink: 0;
+    }
+    .drawer-divider { height: 1px; background: var(--line); margin: 12px 18px; }
+    .drawer-foot { padding: 0 18px; font-size: 0.7rem; color: var(--text-dim); margin-top: auto; }
+
+    /* ===== TYPOGRAPHY ===== */
+    h1, h2, h3 { color: #fff; text-transform: uppercase; letter-spacing: 2px; }
+    .section-title {
+      text-align: center;
+      margin: 46px 0 24px;
+      font-size: 1.7rem;
+      background: linear-gradient(135deg, var(--cyan), var(--violet));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      position: relative;
+    }
+    .section-title::after {
+      content: &quot;&quot;;
+      display: block;
+      width: 60px; height: 3px;
+      background: linear-gradient(90deg, var(--cyan), var(--violet));
+      margin: 8px auto 0;
+      border-radius: 3px;
+      box-shadow: 0 0 14px rgba(34,211,238,0.5);
+    }
+
+    /* ===== HERO ===== */
+    .hero { text-align: center; padding: 30px 0 20px; }
+    .hero h1 {
+      font-size: 2rem; margin-bottom: 14px;
+      text-shadow: 0 0 30px rgba(34,211,238,0.35);
+    }
+    .hero p {
+      font-size: 0.98rem; max-width: 620px; margin: 0 auto;
+      color: var(--text-dim); line-height: 1.7;
+    }
+
+    /* ===== PROOFS ===== */
+    .proofs-container {
+      width: 100%; overflow: hidden;
+      padding: 10px 0; position: relative;
+      margin: 8px 0 34px;
+      mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+      -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+    }
+    .proofs-track {
+      display: flex; gap: 14px; width: max-content;
+      animation: scrollProofs 50s linear infinite;
+      padding: 6px 0;
+    }
+    .proofs-track:hover { animation-play-state: paused; }
+    @keyframes scrollProofs {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .proof-card {
+      width: 290px; flex-shrink: 0;
+      background: rgba(17, 24, 39, 0.85);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px 16px;
+      text-decoration: none; display: block;
+      transition: 0.3s;
+      backdrop-filter: blur(8px);
+    }
+    .proof-card:hover {
+      border-color: var(--usdt-bright);
+      box-shadow: 0 8px 24px var(--usdt-glow);
+      transform: translateY(-4px);
+    }
+    .proof-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+    .proof-badge {
+      font-size: 0.58rem; letter-spacing: 1.5px; text-transform: uppercase;
+      color: var(--usdt-bright);
+      background: rgba(38, 161, 123, 0.12);
+      border: 1px solid rgba(38, 161, 123, 0.35);
+      padding: 3px 8px; border-radius: 20px; font-weight: bold;
+    }
+    .proof-logo {
+      width: 30px; height: 30px;
+      display: flex; align-items: center; justify-content: center;
+      background: var(--usdt); border-radius: 50%; flex-shrink: 0;
+      box-shadow: 0 0 10px var(--usdt-glow);
+    }
+    .proof-logo svg { width: 18px; height: 18px; }
+    .proof-amount {
+      font-size: 1.35rem; font-weight: 900; color: #fff;
+      letter-spacing: 1px; margin-bottom: 2px;
+    }
+    .proof-amount small { font-size: 0.66rem; color: var(--usdt-bright); font-weight: bold; margin-left: 5px; }
+    .proof-network {
+      display: inline-block; font-size: 0.56rem; font-weight: bold;
+      letter-spacing: 1px; color: #04121a; background: var(--usdt-bright);
+      padding: 2px 7px; border-radius: 4px; margin-bottom: 7px;
+    }
+    .proof-hash {
+      font-size: 0.6rem; color: var(--cyan);
+      word-break: break-all; line-height: 1.5; margin-bottom: 7px;
+    }
+    .proof-meta {
+      display: flex; justify-content: space-between;
+      font-size: 0.56rem; color: var(--text-dim);
+      border-top: 1px solid var(--line); padding-top: 7px;
+    }
+    .proof-meta strong { color: var(--cyan); }
+
+    /* ===== PRICING 2×2 ===== */
+    .pricing-cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-bottom: 34px;
+      max-width: 720px;
+      margin-left: auto; margin-right: auto;
+    }
+    .card {
+      background: rgba(17, 24, 39, 0.82);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 22px 14px 18px;
+      text-align: center;
+      transition: 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+      position: relative;
+      display: flex; flex-direction: column;
+      backdrop-filter: blur(8px);
+    }
+    .card:hover {
+      border-color: var(--cyan);
+      box-shadow: 0 10px 28px rgba(34, 211, 238, 0.18);
+      transform: translateY(-4px);
+    }
+    .card.popular {
+      border: 2px solid var(--gold);
+      box-shadow: 0 4px 22px var(--gold-glow);
+      background: rgba(30, 35, 50, 0.9);
+    }
+    .popular-badge {
+      position: absolute; top: -11px; left: 50%;
+      transform: translateX(-50%);
+      background: linear-gradient(135deg, var(--gold), #f59e0b);
+      color: #1a1200; font-weight: 900;
+      padding: 4px 12px; border-radius: 20px;
+      font-size: 0.55rem; letter-spacing: 1px;
+      box-shadow: 0 3px 14px var(--gold-glow);
+      white-space: nowrap;
+    }
+    .card h3 { font-size: 1.2rem; color: var(--cyan); margin-top: 4px; letter-spacing: 1.5px; }
+    .card.popular h3 { color: var(--gold); }
+    .card .price { font-size: 1.7rem; font-weight: 900; color: #fff; margin: 8px 0 2px; }
+    .card .price small { font-size: 0.72rem; color: var(--text-dim); font-weight: normal; }
+    .card ul { list-style: none; text-align: left; padding: 0; margin: 12px 0; flex: 1; }
+    .card ul li {
+      padding: 5px 0; border-bottom: 1px solid rgba(30,42,68,0.7);
+      font-size: 0.7rem; display: flex; align-items: flex-start;
+      gap: 6px; color: var(--text-dim); line-height: 1.35;
+    }
+    .card ul li::before { content: &quot;✓&quot;; color: var(--usdt-bright); font-weight: 900; flex-shrink: 0; }
+
+    /* ===== BUTTONS ===== */
+    .btn {
+      background: linear-gradient(135deg, var(--usdt), #1e8a68);
+      border: none; color: #fff;
+      padding: 9px 16px; border-radius: 30px;
+      font-weight: bold; cursor: pointer; transition: 0.3s;
+      text-transform: uppercase; letter-spacing: 1px;
+      font-size: 0.68rem; margin-top: 6px;
+      display: inline-block; text-decoration: none; font-family: inherit;
+      box-shadow: 0 4px 14px var(--usdt-glow);
+      width: 100%;
+    }
+    .btn:hover {
+      box-shadow: 0 8px 24px var(--usdt-glow);
+      transform: translateY(-2px);
+    }
+    .btn.gold {
+      background: linear-gradient(135deg, var(--gold), #f59e0b);
+      color: #1a1200;
+      box-shadow: 0 4px 14px var(--gold-glow);
+    }
+    .btn.gold:hover { box-shadow: 0 8px 24px var(--gold-glow); }
+
+    /* ===== MODAL ===== */
+    .modal-overlay {
+      display: none; position: fixed; inset: 0;
+      background: rgba(3, 6, 12, 0.8);
+      z-index: 1000; justify-content: center; align-items: center;
+      backdrop-filter: blur(6px); padding: 12px;
+    }
+    .modal-overlay.active { display: flex; }
+    .modal {
+      background: linear-gradient(170deg, #121c31, #080e1a);
+      border: 1px solid var(--line-bright);
+      border-radius: 18px; padding: 24px 18px;
+      width: 100%; max-width: 620px; max-height: 90vh;
+      overflow-y: auto; position: relative;
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.7);
+    }
+    .modal h2 { color: var(--cyan); margin-bottom: 12px; text-align: center; font-size: 1.1rem; }
+    .modal-close {
+      position: absolute; top: 10px; right: 14px;
+      font-size: 1.6rem; color: var(--text-dim); cursor: pointer; line-height: 1;
+    }
+    .modal-close:hover { color: #fff; }
+
+    .payment-methods { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 14px 0; }
+    .method {
+      background: var(--bg-soft);
+      border: 2px solid var(--line);
+      border-radius: 12px; padding: 10px 8px;
+      width: calc(33.333% - 8px); min-width: 92px;
+      text-align: center; cursor: pointer; transition: 0.25s;
+    }
+    .method:hover { border-color: var(--line-bright); }
+    .method.selected {
+      border-color: var(--cyan);
+      box-shadow: 0 0 16px rgba(34,211,238,0.35);
+      background: rgba(34, 211, 238, 0.06);
+    }
+    .method img { width: 30px; height: 30px; margin-bottom: 4px; border-radius: 50%; }
+    .method span { display: block; font-weight: bold; font-size: 0.66rem; }
+
+    .address-box {
+      background: #060b14; padding: 10px 12px;
+      border-radius: 10px; margin: 10px 0;
+      display: flex; align-items: center; justify-content: space-between;
+      border: 1px solid var(--line); gap: 8px;
+    }
+    .address-box .addr { word-break: break-all; font-size: 0.68rem; color: var(--cyan); font-family: monospace; }
+    .address-box .copy-btn {
+      background: transparent; border: 1px solid var(--cyan);
+      color: var(--cyan); padding: 5px 10px; border-radius: 6px;
+      cursor: pointer; font-size: 0.62rem; flex-shrink: 0;
+      font-family: inherit; font-weight: bold;
+    }
+    .address-box .copy-btn:hover { background: var(--cyan); color: #04121a; }
+
+    .qr-code-container {
+      display: flex; justify-content: center;
+      margin: 12px 0; padding: 10px;
+      background: #060b14; border-radius: 12px;
+      border: 1px solid var(--line);
+    }
+    .payment-footer { text-align: center; margin-top: 12px; }
+    .payment-footer .btn {
+      background: linear-gradient(135deg, var(--cyan), var(--violet));
+      color: #04121a; border: none; font-weight: 900;
+    }
+
+    .paid-form {
+      display: none; margin-top: 14px;
+      background: var(--bg-soft); padding: 14px;
+      border-radius: 12px; border: 1px solid var(--line);
+    }
+    .paid-form h3 { color: var(--violet); font-size: 0.84rem; margin-bottom: 6px; }
+    .paid-form input, .paid-form textarea {
+      width: 100%; background: #060b14;
+      border: 1px solid var(--line); color: var(--text);
+      padding: 9px 10px; margin: 6px 0; border-radius: 8px;
+      font-family: inherit; font-size: 0.78rem;
+    }
+    .paid-form input:focus {
+      outline: none; border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(34,211,238,0.12);
+    }
+    .paid-form input[type=&quot;file&quot;] { padding: 6px; }
+    .paid-form .btn {
+      width: 100%; background: var(--violet);
+      border-color: var(--violet); color: #fff; margin-top: 6px;
+    }
+
+    /* ===== CONTACT ===== */
+    .contact-info {
+      text-align: center; margin: 16px 0;
+      display: flex; flex-direction: column;
+      gap: 8px; align-items: center;
+    }
+    .contact-info p {
+      background: rgba(17, 24, 39, 0.8);
+      border: 1px solid var(--line);
+      padding: 10px 20px; border-radius: 10px;
+      display: inline-flex; align-items: center;
+      gap: 8px; transition: 0.25s; font-size: 0.82rem;
+      backdrop-filter: blur(6px);
+    }
+    .contact-info p:hover {
+      border-color: var(--cyan);
+      box-shadow: 0 4px 18px rgba(34,211,238,0.25);
+    }
+    .contact-info a { color: var(--cyan); text-decoration: none; font-weight: bold; }
+    .contact-info a:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center; margin: 46px 0 16px;
+      color: var(--text-dim); font-size: 0.7rem;
+      letter-spacing: 1px; opacity: 0.7;
+    }
+
+    /* ===== MOBILE ===== */
+    @media (max-width: 600px) {
+      .container { padding: 14px; }
+      .brand-text { font-size: 1.1rem; letter-spacing: 2px; }
+      .brand svg { width: 34px; height: 34px; }
+      .menu-btn { width: 40px; height: 40px; }
+      .hero h1 { font-size: 1.45rem; }
+      .hero p { font-size: 0.86rem; }
+      .section-title { font-size: 1.3rem; margin: 38px 0 20px; }
+      .pricing-cards { gap: 10px; }
+      .card { padding: 18px 10px 14px; border-radius: 12px; }
+      .card h3 { font-size: 1rem; }
+      .card .price { font-size: 1.35rem; }
+      .card .price small { font-size: 0.6rem; }
+      .card ul li { font-size: 0.62rem; padding: 4px 0; }
+      .popular-badge { font-size: 0.48rem; padding: 3px 9px; }
+      .proof-card { width: 250px; }
+      .method { width: calc(50% - 6px); }
+      .contact-info p { font-size: 0.72rem; padding: 9px 14px; }
+    }
+    @media (max-width: 360px) {
+      .pricing-cards { grid-template-columns: 1fr; }
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;!-- ===== GALAXY BACKGROUND ===== --&gt;
+&lt;div class=&quot;galaxy&quot;&gt;
+  &lt;div class=&quot;stars&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;stars2&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;stars3&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;shooting-star&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;shooting-star delay&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;shooting-star delay2&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- ===== DRAWER ===== --&gt;
+&lt;div class=&quot;drawer-overlay&quot; id=&quot;drawerOverlay&quot;&gt;&lt;/div&gt;
+&lt;aside class=&quot;drawer&quot; id=&quot;drawer&quot;&gt;
+  &lt;div class=&quot;drawer-head&quot;&gt;
+    &lt;div class=&quot;brand&quot;&gt;
+      &lt;svg viewBox=&quot;0 0 339.43 295.27&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;
+        &lt;path d=&quot;m62.15 1.45-61.89 130a2.52 2.52 0 0 0 .54 2.94l167.15 160.17a2.55 2.55 0 0 0 3.53 0L338.63 134.4a2.52 2.52 0 0 0 .54-2.94l-61.89-130A2.5 2.5 0 0 0 275 0H64.45a2.5 2.5 0 0 0-2.3 1.45Z&quot; fill=&quot;#50af95&quot;/&gt;
+        &lt;path d=&quot;M191.19 144.8c-1.2.09-7.4.46-21.23.46-11 0-18.81-.33-21.55-.46-42.51-1.87-74.24-9.27-74.24-18.13s31.73-16.25 74.24-18.15v28.91c2.78.2 10.74.67 21.74.67 13.2 0 19.81-.55 21-.66v-28.9c42.42 1.89 74.08 9.29 74.08 18.13s-31.65 16.24-74.08 18.12Zm0-39.25V79.68h59.2V40.23H89.21v39.45h59.19v25.86c-48.11 2.21-84.29 11.74-84.29 23.16s36.18 20.94 84.29 23.16v82.9h42.78v-82.93c48-2.21 84.12-11.73 84.12-23.14s-36.09-20.93-84.12-23.15Zm0 0Z&quot; fill=&quot;#fff&quot;/&gt;
+      &lt;/svg&gt;
+      &lt;span class=&quot;brand-text&quot;&gt;FLASH &lt;span&gt;USDT&lt;/span&gt;&lt;/span&gt;
+    &lt;/div&gt;
+    &lt;span class=&quot;drawer-close&quot; id=&quot;drawerClose&quot;&gt;&amp;times;&lt;/span&gt;
+  &lt;/div&gt;
+  &lt;nav class=&quot;drawer-nav&quot;&gt;
+    &lt;a href=&quot;#home&quot;&gt;&lt;span class=&quot;nav-ico&quot;&gt;🏠&lt;/span&gt; Home&lt;/a&gt;
+    &lt;a href=&quot;#proofs&quot;&gt;&lt;span class=&quot;nav-ico&quot;&gt;🧾&lt;/span&gt; Proofs&lt;/a&gt;
+    &lt;a href=&quot;#flash&quot;&gt;&lt;span class=&quot;nav-ico&quot;&gt;⚡&lt;/span&gt; Flash USDT&lt;/a&gt;
+    &lt;a href=&quot;#software&quot;&gt;&lt;span class=&quot;nav-ico&quot;&gt;💻&lt;/span&gt; Software&lt;/a&gt;
+    &lt;a href=&quot;#contact&quot;&gt;&lt;span class=&quot;nav-ico&quot;&gt;💬&lt;/span&gt; Contact&lt;/a&gt;
+  &lt;/nav&gt;
+  &lt;div class=&quot;drawer-divider&quot;&gt;&lt;/div&gt;
+  &lt;nav class=&quot;drawer-nav&quot;&gt;
+    &lt;a href=&quot;mailto:thetlstrader@gmail.com&quot;&gt;&lt;span class=&quot;nav-ico&quot;&gt;📧&lt;/span&gt; Email&lt;/a&gt;
+    &lt;a href=&quot;https://t.me/TLSTRADER&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;&lt;span class=&quot;nav-ico&quot;&gt;✈️&lt;/span&gt; Telegram&lt;/a&gt;
+    &lt;a href=&quot;https://wa.me/923329543344&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;&lt;span class=&quot;nav-ico&quot;&gt;📱&lt;/span&gt; WhatsApp&lt;/a&gt;
+  &lt;/nav&gt;
+  &lt;div class=&quot;drawer-foot&quot;&gt;© 2026 Flash USDT – Operational Security.&lt;/div&gt;
+&lt;/aside&gt;
+
+&lt;!-- ===== PAYMENT MODAL ===== --&gt;
+&lt;div class=&quot;modal-overlay&quot; id=&quot;paymentModal&quot;&gt;
+  &lt;div class=&quot;modal&quot;&gt;
+    &lt;span class=&quot;modal-close&quot; onclick=&quot;closeModal()&quot;&gt;&amp;times;&lt;/span&gt;
+    &lt;h2&gt;Select Payment Method&lt;/h2&gt;
+    &lt;div id=&quot;planInfo&quot; style=&quot;color:var(--text-dim); text-align:center; margin-bottom:8px; font-size:0.76rem;&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;payment-methods&quot; id=&quot;paymentMethods&quot;&gt;&lt;/div&gt;
+    &lt;div id=&quot;paymentDetails&quot; style=&quot;display:none;&quot;&gt;
+      &lt;div class=&quot;address-box&quot;&gt;
+        &lt;span class=&quot;addr&quot; id=&quot;addressDisplay&quot;&gt;&lt;/span&gt;
+        &lt;button class=&quot;copy-btn&quot; onclick=&quot;copyAddress()&quot;&gt;Copy&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;qr-code-container&quot; id=&quot;qrCodeContainer&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;payment-footer&quot;&gt;
+        &lt;button class=&quot;btn&quot; onclick=&quot;showPaidForm()&quot;&gt;I Have Paid&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;paid-form&quot; id=&quot;paidForm&quot;&gt;
+        &lt;h3&gt;Confirm Payment&lt;/h3&gt;
+        &lt;input type=&quot;email&quot; id=&quot;payerEmail&quot; placeholder=&quot;Your Email&quot; required&gt;
+        &lt;input type=&quot;text&quot; id=&quot;txId&quot; placeholder=&quot;Transaction ID (TXID)&quot; required&gt;
+        &lt;input type=&quot;file&quot; id=&quot;receiptUpload&quot; accept=&quot;image/*&quot; required&gt;
+        &lt;button class=&quot;btn&quot; onclick=&quot;submitPayment()&quot;&gt;Submit &amp; Verify&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;container&quot;&gt;
+  &lt;div class=&quot;topbar&quot;&gt;
+    &lt;div class=&quot;brand&quot;&gt;
+      &lt;svg viewBox=&quot;0 0 339.43 295.27&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;
+        &lt;path d=&quot;m62.15 1.45-61.89 130a2.52 2.52 0 0 0 .54 2.94l167.15 160.17a2.55 2.55 0 0 0 3.53 0L338.63 134.4a2.52 2.52 0 0 0 .54-2.94l-61.89-130A2.5 2.5 0 0 0 275 0H64.45a2.5 2.5 0 0 0-2.3 1.45Z&quot; fill=&quot;#50af95&quot;/&gt;
+        &lt;path d=&quot;M191.19 144.8c-1.2.09-7.4.46-21.23.46-11 0-18.81-.33-21.55-.46-42.51-1.87-74.24-9.27-74.24-18.13s31.73-16.25 74.24-18.15v28.91c2.78.2 10.74.67 21.74.67 13.2 0 19.81-.55 21-.66v-28.9c42.42 1.89 74.08 9.29 74.08 18.13s-31.65 16.24-74.08 18.12Zm0-39.25V79.68h59.2V40.23H89.21v39.45h59.19v25.86c-48.11 2.21-84.29 11.74-84.29 23.16s36.18 20.94 84.29 23.16v82.9h42.78v-82.93c48-2.21 84.12-11.73 84.12-23.14s-36.09-20.93-84.12-23.15Zm0 0Z&quot; fill=&quot;#fff&quot;/&gt;
+      &lt;/svg&gt;
+      &lt;span class=&quot;brand-text&quot;&gt;FLASH &lt;span&gt;USDT&lt;/span&gt;&lt;/span&gt;
+    &lt;/div&gt;
+    &lt;button class=&quot;menu-btn&quot; id=&quot;menuBtn&quot; aria-label=&quot;Open menu&quot;&gt;
+      &lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;
+    &lt;/button&gt;
+  &lt;/div&gt;
+
+  &lt;section id=&quot;home&quot; class=&quot;hero&quot;&gt;
+    &lt;h1&gt;Professional Flash USDT Service&lt;/h1&gt;
+    &lt;p&gt;Instant, tradable, and fully transferable USDT flash across multiple networks. All transactions pass wallet validations and remain spendable for 90–100 days. No traces, fully anonymous.&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section id=&quot;proofs&quot;&gt;
+    &lt;h2 class=&quot;section-title&quot;&gt;Recent Proofs&lt;/h2&gt;
+    &lt;div class=&quot;proofs-container&quot;&gt;
+      &lt;div class=&quot;proofs-track&quot; id=&quot;proofsTrack&quot;&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;section id=&quot;flash&quot;&gt;
+    &lt;h2 class=&quot;section-title&quot;&gt;Flash USDT Plans&lt;/h2&gt;
+    &lt;div class=&quot;pricing-cards&quot;&gt;
+      &lt;div class=&quot;card&quot;&gt;
+        &lt;h3&gt;Basic&lt;/h3&gt;
+        &lt;div class=&quot;price&quot;&gt;$30 &lt;small&gt;/ 1k&lt;/small&gt;&lt;/div&gt;
+        &lt;ul&gt;
+          &lt;li&gt;Transferable&lt;/li&gt;
+          &lt;li&gt;Tradable&lt;/li&gt;
+          &lt;li&gt;Gambling compatible&lt;/li&gt;
+          &lt;li&gt;All major wallets&lt;/li&gt;
+          &lt;li&gt;Validation 90-100 days&lt;/li&gt;
+        &lt;/ul&gt;
+        &lt;button class=&quot;btn&quot; onclick=&quot;openModal('Basic', 30, '1k')&quot;&gt;Place Order&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;card&quot;&gt;
+        &lt;h3&gt;Standard&lt;/h3&gt;
+        &lt;div class=&quot;price&quot;&gt;$100 &lt;small&gt;/ 5k&lt;/small&gt;&lt;/div&gt;
+        &lt;ul&gt;
+          &lt;li&gt;Same quality&lt;/li&gt;
+          &lt;li&gt;Higher volume&lt;/li&gt;
+          &lt;li&gt;Instant delivery&lt;/li&gt;
+          &lt;li&gt;All networks&lt;/li&gt;
+          &lt;li&gt;Validation 90-100 days&lt;/li&gt;
+        &lt;/ul&gt;
+        &lt;button class=&quot;btn&quot; onclick=&quot;openModal('Standard', 100, '5k')&quot;&gt;Place Order&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;card popular&quot;&gt;
+        &lt;div class=&quot;popular-badge&quot;&gt;MOST POPULAR&lt;/div&gt;
+        &lt;h3&gt;Premium&lt;/h3&gt;
+        &lt;div class=&quot;price&quot;&gt;$170 &lt;small&gt;/ 10k&lt;/small&gt;&lt;/div&gt;
+        &lt;ul&gt;
+          &lt;li&gt;Best value&lt;/li&gt;
+          &lt;li&gt;Transferable &amp; Tradable&lt;/li&gt;
+          &lt;li&gt;Gambling enabled&lt;/li&gt;
+          &lt;li&gt;Trust, MetaMask, Binance, KuCoin, Bybit, Bitget&lt;/li&gt;
+          &lt;li&gt;Validation 90-100 days&lt;/li&gt;
+        &lt;/ul&gt;
+        &lt;button class=&quot;btn gold&quot; onclick=&quot;openModal('Premium', 170, '10k')&quot;&gt;Place Order&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;card&quot;&gt;
+        &lt;h3&gt;Whale&lt;/h3&gt;
+        &lt;div class=&quot;price&quot;&gt;$500 &lt;small&gt;/ 100k&lt;/small&gt;&lt;/div&gt;
+        &lt;ul&gt;
+          &lt;li&gt;Massive volume&lt;/li&gt;
+          &lt;li&gt;Same top quality&lt;/li&gt;
+          &lt;li&gt;Bulk discount&lt;/li&gt;
+          &lt;li&gt;Works anywhere&lt;/li&gt;
+          &lt;li&gt;Validation 90-100 days&lt;/li&gt;
+        &lt;/ul&gt;
+        &lt;button class=&quot;btn&quot; onclick=&quot;openModal('Whale', 500, '100k')&quot;&gt;Place Order&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;section id=&quot;software&quot;&gt;
+    &lt;h2 class=&quot;section-title&quot;&gt;Flashing Software&lt;/h2&gt;
+    &lt;div class=&quot;pricing-cards&quot;&gt;
+      &lt;div class=&quot;card&quot;&gt;
+        &lt;h3&gt;Demo&lt;/h3&gt;
+        &lt;div class=&quot;price&quot;&gt;$15&lt;/div&gt;
+        &lt;p style=&quot;color:var(--text-dim); font-size:0.68rem; margin:6px 0;&quot;&gt;200 Flash – One time use&lt;/p&gt;
+        &lt;button class=&quot;btn&quot; onclick=&quot;openModal('Demo License', 15, '200 Flash')&quot;&gt;Place Order&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;card&quot;&gt;
+        &lt;h3&gt;Monthly&lt;/h3&gt;
+        &lt;div class=&quot;price&quot;&gt;$500 &lt;small&gt;/ mo&lt;/small&gt;&lt;/div&gt;
+        &lt;p style=&quot;color:var(--text-dim); font-size:0.68rem; margin:6px 0;&quot;&gt;Daily limit: 50k&lt;/p&gt;
+        &lt;button class=&quot;btn&quot; onclick=&quot;openModal('Monthly', 500, '50k/day')&quot;&gt;Place Order&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;card&quot;&gt;
+        &lt;h3&gt;Lifetime&lt;/h3&gt;
+        &lt;div class=&quot;price&quot;&gt;$2500&lt;/div&gt;
+        &lt;p style=&quot;color:var(--text-dim); font-size:0.68rem; margin:6px 0;&quot;&gt;Daily limit: 100k&lt;/p&gt;
+        &lt;button class=&quot;btn&quot; onclick=&quot;openModal('Lifetime', 2500, '100k/day')&quot;&gt;Place Order&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;section id=&quot;contact&quot;&gt;
+    &lt;h2 class=&quot;section-title&quot;&gt;Support&lt;/h2&gt;
+    &lt;div class=&quot;contact-info&quot;&gt;
+      &lt;p&gt;📧 &lt;a href=&quot;mailto:thetlstrader@gmail.com&quot;&gt;thetlstrader@gmail.com&lt;/a&gt;&lt;/p&gt;
+      &lt;p&gt;💬 &lt;a href=&quot;https://t.me/TLSTRADER&quot; target=&quot;_blank&quot;&gt;@TLSTRADER&lt;/a&gt;&lt;/p&gt;
+      &lt;p&gt;📱 &lt;a href=&quot;https://wa.me/923329543344&quot; target=&quot;_blank&quot;&gt;+92 332 9543344&lt;/a&gt;&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;footer&gt;© 2026 Flash USDT – Operational Security.&lt;/footer&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+  /* ===== DRAWER ===== */
+  const drawer = document.getElementById('drawer');
+  const overlay = document.getElementById('drawerOverlay');
+  const menuBtn = document.getElementById('menuBtn');
+  const drawerClose = document.getElementById('drawerClose');
+
+  function openDrawer() {
+    drawer.classList.add('open');
+    overlay.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeDrawer() {
+    drawer.classList.remove('open');
+    overlay.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  menuBtn.addEventListener('click', openDrawer);
+  drawerClose.addEventListener('click', closeDrawer);
+  overlay.addEventListener('click', closeDrawer);
+
+  drawer.querySelectorAll('a[href^=&quot;#&quot;]').forEach(a =&gt; {
+    a.addEventListener('click', function(e) {
+      e.preventDefault();
+      closeDrawer();
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) setTimeout(() =&gt; target.scrollIntoView({ behavior: 'smooth' }), 320);
+    });
+  });
+
+  /* ===== PROOFS ===== */
+  const proofs = [
+    { hash: 'c6583433c98491b7e39f85719aaecd79b423d1e31d2b7ae81811178ff3262185', amount: '—', network: 'TRC20' },
+    { hash: '28ea8d696173e7b2e12df13c798af6a4b7c95fcb808313e28f7dfbafd0ca1227', amount: '—', network: 'TRC20' },
+    { hash: '14bef3911405c28fbe63e9526d56a38862bd098a22b2928fddee3d32c9c7158a', amount: '—', network: 'TRC20' },
+    { hash: '5c08b91592d9a6e1e290af33b5dbd7cb2dac90d8596860ca70c0374efe6c00b7', amount: '—', network: 'TRC20' },
+    { hash: '8e170e1a16ae928661780174266843de805dd328973c8ec1227cc37d27314214', amount: '—', network: 'TRC20' },
+    { hash: 'e8ae6731868a27797558ac3d5aa1cdc1f2e66a6d5f87e6012cbcab00e7b2dcd4', amount: '—', network: 'TRC20' },
+    { hash: '9897997d880a382964732fa1ff3b377b3d954f3f61c588afa5a2ecf4a855f57c', amount: '—', network: 'TRC20' }
+  ];
+  const proofList = [...proofs, ...proofs.slice(0, 3)];
+
+  const usdtSvg = `&lt;svg viewBox=&quot;0 0 339.43 295.27&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;&lt;path d=&quot;m62.15 1.45-61.89 130a2.52 2.52 0 0 0 .54 2.94l167.15 160.17a2.55 2.55 0 0 0 3.53 0L338.63 134.4a2.52 2.52 0 0 0 .54-2.94l-61.89-130A2.5 2.5 0 0 0 275 0H64.45a2.5 2.5 0 0 0-2.3 1.45Z&quot; fill=&quot;#50af95&quot;/&gt;&lt;path d=&quot;M191.19 144.8c-1.2.09-7.4.46-21.23.46-11 0-18.81-.33-21.55-.46-42.51-1.87-74.24-9.27-74.24-18.13s31.73-16.25 74.24-18.15v28.91c2.78.2 10.74.67 21.74.67 13.2 0 19.81-.55 21-.66v-28.9c42.42 1.89 74.08 9.29 74.08 18.13s-31.65 16.24-74.08 18.12Zm0-39.25V79.68h59.2V40.23H89.21v39.45h59.19v25.86c-48.11 2.21-84.29 11.74-84.29 23.16s36.18 20.94 84.29 23.16v82.9h42.78v-82.93c48-2.21 84.12-11.73 84.12-23.14s-36.09-20.93-84.12-23.15Zm0 0Z&quot; fill=&quot;#fff&quot;/&gt;&lt;/svg&gt;`;
+
+  function buildProofCard(proof, index) {
+    const shortHash = proof.hash.slice(0, 10) + '...' + proof.hash.slice(-8);
+    const a = document.createElement('a');
+    a.className = 'proof-card';
+    a.href = 'https://tronscan.org/#/transaction/' + proof.hash;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    a.innerHTML = `
+      &lt;div class=&quot;proof-top&quot;&gt;
+        &lt;span class=&quot;proof-badge&quot;&gt;✔ Confirmed&lt;/span&gt;
+        &lt;span class=&quot;proof-logo&quot;&gt;${usdtSvg}&lt;/span&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;proof-amount&quot;&gt;${proof.amount}&lt;small&gt;USDT&lt;/small&gt;&lt;/div&gt;
+      &lt;div class=&quot;proof-network&quot;&gt;${proof.network}&lt;/div&gt;
+      &lt;div class=&quot;proof-hash&quot;&gt;${shortHash}&lt;/div&gt;
+      &lt;div class=&quot;proof-meta&quot;&gt;
+        &lt;span&gt;TX #${index + 1}&lt;/span&gt;
+        &lt;strong&gt;View on TronScan ↗&lt;/strong&gt;
+      &lt;/div&gt;
+    `;
+    return a;
+  }
+
+  const proofsTrack = document.getElementById('proofsTrack');
+  [...proofList, ...proofList].forEach((proof, i) =&gt; {
+    proofsTrack.appendChild(buildProofCard(proof, i % proofList.length));
+  });
+
+  /* ===== PAYMENT ===== */
+  const paymentMethods = [
+    { name: 'USDT TRC20', img: 'https://cryptologos.cc/logos/tether-usdt-logo.png?v=023', addr: 'TQRdpb7tPMD3JB1NDFnQJn3H1KSaHKyJ3L' },
+    { name: 'USDT BEP20', img: 'https://cryptologos.cc/logos/binance-coin-bnb-logo.png?v=023', addr: '0x16e1eee1527975868e981c393b4f2233b1e782e4' },
+    { name: 'USDT ERC20', img: 'https://cryptologos.cc/logos/tether-usdt-logo.png?v=023', addr: '0x16e1eee1527975868e981c393b4f2233b1e782e4' },
+    { name: 'BTC', img: 'https://cryptologos.cc/logos/bitcoin-btc-logo.png?v=023', addr: '37PY3x679pQzPsJBKnBGVZvKKoFstA' },
+    { name: 'ETH', img: 'https://cryptologos.cc/logos/ethereum-eth-logo.png?v=023', addr: '0x16e1eee1527975868e981c393b4f2233b1e782e4' }
+  ];
+
+  let currentPlan = {};
+  let selectedMethod = null;
+
+  function openModal(planName, price, amount) {
+    currentPlan = { planName, price, amount };
+    document.getElementById('planInfo').innerText = `Plan: ${planName}  |  $${price}  |  ${amount}`;
+    document.getElementById('paymentModal').classList.add('active');
+    document.getElementById('paymentDetails').style.display = 'none';
+    document.getElementById('paidForm').style.display = 'none';
+    document.getElementById('qrCodeContainer').innerHTML = '';
+    selectedMethod = null;
+    document.querySelectorAll('.method').forEach(el =&gt; el.classList.remove('selected'));
+    renderPaymentMethods();
+  }
+
+  function closeModal() {
+    document.getElementById('paymentModal').classList.remove('active');
+    selectedMethod = null;
+    document.getElementById('qrCodeContainer').innerHTML = '';
+  }
+
+  document.getElementById('paymentModal').addEventListener('click', function(e) {
+    if (e.target === this) closeModal();
+  });
+
+  function renderPaymentMethods() {
+    const container = document.getElementById('paymentMethods');
+    container.innerHTML = '';
+    paymentMethods.forEach((method, index) =&gt; {
+      const div = document.createElement('div');
+      div.className = 'method';
+      div.dataset.index = index;
+      div.innerHTML = `&lt;img src=&quot;${method.img}&quot; alt=&quot;${method.name}&quot; onerror=&quot;this.style.display='none'&quot;&gt;&lt;span&gt;${method.name}&lt;/span&gt;`;
+      div.onclick = () =&gt; selectMethod(index);
+      container.appendChild(div);
+    });
+  }
+
+  function selectMethod(index) {
+    selectedMethod = index;
+    document.querySelectorAll('.method').forEach((el, i) =&gt; {
+      el.classList.toggle('selected', i === index);
+    });
+    const method = paymentMethods[index];
+    document.getElementById('addressDisplay').innerText = method.addr;
+    document.getElementById('paymentDetails').style.display = 'block';
+    document.getElementById('paidForm').style.display = 'none';
+    const qrContainer = document.getElementById('qrCodeContainer');
+    qrContainer.innerHTML = '';
+    new QRCode(qrContainer, {
+      text: method.addr,
+      width: 160,
+      height: 160,
+      colorDark: &quot;#22d3ee&quot;,
+      colorLight: &quot;#060b14&quot;,
+      correctLevel: QRCode.CorrectLevel.H
+    });
+  }
+
+  function copyAddress() {
+    const addr = document.getElementById('addressDisplay').innerText;
+    navigator.clipboard.writeText(addr).then(() =&gt; alert('Address copied!'))
+      .catch(() =&gt; prompt('Manual copy:', addr));
+  }
+
+  function showPaidForm() {
+    if (selectedMethod === null) { alert('Select a payment method first.'); return; }
+    document.getElementById('paidForm').style.display = 'block';
+  }
+
+  function submitPayment() {
+    const email = document.getElementById('payerEmail').value.trim();
+    const txid = document.getElementById('txId').value.trim();
+    const fileInput = document.getElementById('receiptUpload');
+    if (!email || !txid || !fileInput.files.length) {
+      alert('Please fill all fields and upload a receipt screenshot.');
+      return;
+    }
+    const file = fileInput.files[0];
+    const reader = new FileReader();
+    reader.onload = function(e) {
+      const receiptDataUrl = e.target.result;
+      const method = paymentMethods[selectedMethod];
+      const body = `Order Details:\nPlan: ${currentPlan.planName}\nPrice: $${currentPlan.price}\nAmount: ${currentPlan.amount}\nPayment Method: ${method.name}\nWallet Address: ${method.addr}\nUser Email: ${email}\nTXID: ${txid}\nReceipt: [Attached as image - please save manually]\n\nReceipt Data URL: ${receiptDataUrl}`;
+      const mailto = `mailto:thetlstrader@gmail.com?subject=Payment%20Confirmation%20-%20${encodeURIComponent(currentPlan.planName)}&amp;body=${encodeURIComponent(body)}`;
+      window.location.href = mailto;
+      alert('Your email client will open. Please send the email. If the receipt image is not attached, please attach it manually.');
+      closeModal();
+    };
+    reader.readAsDataURL(file);
+  }
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>
